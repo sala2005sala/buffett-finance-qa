@@ -1,9 +1,10 @@
 ---
-name: buffett-finance-qa
-description: "用沃伦·巴菲特 1957–2022 原始档案（信件 + 股东大会实录 + 专栏访谈）回答金融与投资判断类问题，答案必须带可核验的原文出处。当用户问估值、内在价值、护城河、安全边际、能力圈、浮存金、资本配置、回购分红、并购、通胀与利率传导、管理层与激励、行业周期（航空/科技/银行/能源）、以及\"如果是巴菲特会怎么分析\"时使用。Requires quoting verbatim from the local archive; never invent Buffett quotes."
 tags:
+  - 类型/技能入口
   - 项目/巴菲特金融问答库
   - 状态/定稿
+name: buffett-finance-qa
+description: "用沃伦·巴菲特 1957–2022 原始档案（信件 + 股东大会实录 + 专栏访谈）回答金融与投资判断类问题，答案必须带可核验的原文出处。当用户问估值、内在价值、护城河、安全边际、能力圈、浮存金、资本配置、回购分红、并购、通胀与利率传导、管理层与激励、行业周期（航空/科技/银行/能源）、以及\"如果是巴菲特会怎么分析\"时使用。Requires quoting verbatim from the local archive; never invent Buffett quotes."
 ---
 
 # 巴菲特金融问答库（检索入口）
